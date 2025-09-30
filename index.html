@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pameran Batik Indonesia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <style>
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+      .swiper-slide {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .swiper-pagination-bullet-active {
+        background-color: #b45309 !important;
+      }
+      .swiper-button-next,
+      .swiper-button-prev {
+        color: #b45309 !important;
+      }
+    </style>
+  </head>
+  <body class="bg-amber-50">
+    <!-- Header & Navigation -->
+    <header class="bg-amber-900 text-amber-50 sticky top-0 z-50 shadow-lg">
+      <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <div class="flex items-center">
+          <i class="fas fa-palette text-amber-300 text-2xl mr-2"></i>
+          <h1 class="text-xl font-bold">Batik Nusantara</h1>
+        </div>
+        <nav class="hidden md:block">
+          <ul class="flex space-x-8">
+            <li><a href="#home" class="hover:text-amber-300 transition duration-300">Home</a></li>
+            <li><a href="#about" class="hover:text-amber-300 transition duration-300">Tentang Batik</a></li>
+            <li><a href="#history" class="hover:text-amber-300 transition duration-300">Sejarah</a></li>
+            <li><a href="#gallery" class="hover:text-amber-300 transition duration-300">Galeri</a></li>
+          </ul>
+        </nav>
+        <button class="md:hidden text-amber-50">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Banner Slider -->
+    <section id="home" class="relative">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="relative h-96 md:h-screen">
+              <div class="absolute inset-0 bg-gradient-to-r from-amber-900/70 to-amber-900/30 z-10"></div>
+              <img src="apin/batik_model_1x1.png" alt="Batik Indonesia" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 flex items-center z-20">
+                <div class="container mx-auto px-4 text-amber-50">
+                  <h2 class="text-4xl md:text-6xl font-bold mb-4">Keindahan Batik Nusantara</h2>
+                  <p class="text-xl md:text-2xl mb-8">Warisan Budaya yang Mendunia</p>
+                  <a href="#gallery" class="bg-amber-600 hover:bg-amber-700 text-amber-50 px-6 py-3 rounded-lg inline-block transition duration-300">Jelajahi Koleksi</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="relative h-96 md:h-screen">
+              <div class="absolute inset-0 bg-gradient-to-r from-amber-900/70 to-amber-900/30 z-10"></div>
+              <img src="apin/ChatGPT Image 30 Sep 2025, 07.10.35.png" alt="Motif Batik" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 flex items-center z-20">
+                <div class="container mx-auto px-4 text-amber-50">
+                  <h2 class="text-4xl md:text-6xl font-bold mb-4">Ragam Motif Batik</h2>
+                  <p class="text-xl md:text-2xl mb-8">Setiap Pola Memiliki Makna Mendalam</p>
+                  <a href="#about" class="bg-amber-600 hover:bg-amber-700 text-amber-50 px-6 py-3 rounded-lg inline-block transition duration-300">Pelajari Maknanya</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="relative h-96 md:h-screen">
+              <div class="absolute inset-0 bg-gradient-to-r from-amber-900/70 to-amber-900/30 z-10"></div>
+              <img src="apin/Ibu-Ibu-Giriloyo.jpg" alt="Proses Membatik" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 flex items-center z-20">
+                <div class="container mx-auto px-4 text-amber-50">
+                  <h2 class="text-4xl md:text-6xl font-bold mb-4">Seni Membatik</h2>
+                  <p class="text-xl md:text-2xl mb-8">Proses Penuh Ketelitian dan Kesabaran</p>
+                  <a href="#history" class="bg-amber-600 hover:bg-amber-700 text-amber-50 px-6 py-3 rounded-lg inline-block transition duration-300">Pelajari Sejarah</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- Tentang Batik Indonesia -->
+    <section id="about" class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Tentang Batik Indonesia</h2>
+        <div class="flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+            <img src="apin/batik_model_1x1.png" alt="Batik Indonesia" class="rounded-lg shadow-lg" />
+          </div>
+          <div class="md:w-1/2">
+            <p class="text-amber-800 mb-4">Batik adalah warisan budaya Indonesia yang telah diakui oleh UNESCO sebagai Warisan Kemanusiaan untuk Budaya Lisan dan Nonbendawi pada tahun 2009.</p>
+            <p class="text-amber-800 mb-4">
+              Kata "batik" berasal dari gabungan dua kata bahasa Jawa: "amba", yang berarti "menulis", dan "titik", yang berarti "titik". Batik tidak hanya sekadar kain bermotif, tetapi juga mengandung filosofi dan makna mendalam dalam
+              setiap polanya.
+            </p>
+            <p class="text-amber-800 mb-6">
+              Setiap daerah di Indonesia memiliki ciri khas motif batiknya sendiri, seperti Batik Parang dari Yogyakarta, Batik Mega Mendung dari Cirebon, Batik Sekar Jagad dari Jawa Tengah, dan masih banyak lagi.
+            </p>
+            <a href="#gallery" class="bg-amber-600 hover:bg-amber-700 text-amber-50 px-6 py-3 rounded-lg inline-block transition duration-300">Lihat Ragam Motif</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sejarah Batik Indonesia -->
+    <section id="history" class="py-16 bg-amber-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Sejarah Batik Indonesia</h2>
+        <div class="flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8 order-2 md:order-1">
+            <p class="text-amber-800 mb-4">
+              Sejarah batik di Indonesia berkaitan erat dengan perkembangan Kerajaan Majapahit dan penyebaran ajaran Islam di Pulau Jawa. Dalam beberapa catatan, pengembangan batik banyak dilakukan pada masa-masa kerajaan Mataram, kemudian
+              pada masa kerajaan Solo dan Yogyakarta.
+            </p>
+            <p class="text-amber-800 mb-4">Awalnya, batik hanya dikenakan oleh kalangan kerajaan untuk upacara adat dan keagamaan. Seiring waktu, batik mulai diproduksi secara massal dan menjadi pakaian sehari-hari masyarakat Indonesia.</p>
+            <p class="text-amber-800 mb-6">
+              Teknik pembuatan batik sendiri terbagi menjadi batik tulis, batik cap, dan batik printing. Batik tulis merupakan jenis batik yang paling bernilai tinggi karena dibuat secara manual dengan menggunakan alat bernama canting.
+            </p>
+            <a href="#gallery" class="bg-amber-600 hover:bg-amber-700 text-amber-50 px-6 py-3 rounded-lg inline-block transition duration-300">Lihat Koleksi Batik</a>
+          </div>
+          <div class="md:w-1/2 order-1 md:order-2">
+            <img src="apin/ChatGPT Image 30 Sep 2025, 08.24.30.png" alt="Sejarah Batik" class="rounded-lg shadow-lg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri Batik -->
+    <section id="gallery" class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Galeri Batik Indonesia</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Batik Parang -->
+          <div class="bg-amber-50 rounded-lg overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+            <img src="apin/Hailuo_Image_buatkan saya seorang model pri_429246331073507332.png" alt="Batik Parang" class="w-full h-64 object-cover" />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-amber-900 mb-2">Batik Parang</h3>
+              <p class="text-amber-700 mb-4">Motif batik yang melambangkan kesinambungan, khususnya dalam hal memperbaiki diri.</p>
+              <a href="#" class="text-amber-600 hover:text-amber-800 font-medium">Lihat Detail →</a>
+            </div>
+          </div>
+
+          <!-- Batik Mega Mendung -->
+          <div class="bg-amber-50 rounded-lg overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+            <img src="apin/batik_model2_1x1.png" alt="Batik Mega Mendung" class="w-full h-64 object-cover" />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-amber-900 mb-2">Batik Mega Mendung</h3>
+              <p class="text-amber-700 mb-4">Motif batik khas Cirebon dengan bentuk awan yang melambangkan kesabaran.</p>
+              <a href="#" class="text-amber-600 hover:text-amber-800 font-medium">Lihat Detail →</a>
+            </div>
+          </div>
+
+          <!-- Batik Sekar Jagad -->
+          <div class="bg-amber-50 rounded-lg overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+            <img src="apin/Hailuo_Image_buatkan saya seorang model pri_429248137673461772.png" alt="Batik Sekar Jagad" class="w-full h-64 object-cover" />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-amber-900 mb-2">Batik Sekar Jagad</h3>
+              <p class="text-amber-700 mb-4">Motif batik yang melambangkan keindahan dan keragaman di seluruh dunia.</p>
+              <a href="#" class="text-amber-600 hover:text-amber-800 font-medium">Lihat Detail →</a>
+            </div>
+          </div>
+
+          <!-- Batik Kawung -->
+          <div class="bg-amber-50 rounded-lg overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+            <img src="apin/Hailuo_Image_buatkan saya seorang model pri_429248900692914187.png" alt="Batik Kawung" class="w-full h-64 object-cover" />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-amber-900 mb-2">Batik Kawung</h3>
+              <p class="text-amber-700 mb-4">Motif batik geometris yang melambangkan kesempurnaan, kemurnian, dan kesucian.</p>
+              <a href="#" class="text-amber-600 hover:text-amber-800 font-medium">Lihat Detail →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-900 text-amber-50 py-12">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between">
+          <div class="mb-8 md:mb-0">
+            <div class="flex items-center mb-4">
+              <i class="fas fa-palette text-amber-300 text-2xl mr-2"></i>
+              <h2 class="text-xl font-bold">Batik Nusantara</h2>
+            </div>
+            <p class="max-w-md">Mempromosikan dan melestarikan warisan budaya batik Indonesia melalui pameran digital yang dapat diakses oleh semua orang.</p>
+          </div>
+          <div class="mb-8 md:mb-0">
+            <h3 class="text-lg font-bold mb-4">Tautan Cepat</h3>
+            <ul class="space-y-2">
+              <li><a href="#home" class="hover:text-amber-300 transition duration-300">Home</a></li>
+              <li><a href="#about" class="hover:text-amber-300 transition duration-300">Tentang Batik</a></li>
+              <li><a href="#history" class="hover:text-amber-300 transition duration-300">Sejarah</a></li>
+              <li><a href="#gallery" class="hover:text-amber-300 transition duration-300">Galeri</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold mb-4">Hubungi Kami</h3>
+            <div class="flex space-x-4 mb-4">
+              <a href="#" class="text-amber-50 hover:text-amber-300 transition duration-300">
+                <i class="fab fa-instagram text-xl"></i>
+              </a>
+              <a href="#" class="text-amber-50 hover:text-amber-300 transition duration-300">
+                <i class="fab fa-facebook text-xl"></i>
+              </a>
+              <a href="#" class="text-amber-50 hover:text-amber-300 transition duration-300">
+                <i class="fab fa-twitter text-xl"></i>
+              </a>
+            </div>
+            <p>info@batiknusantara.id</p>
+            <p>+62 21 1234 5678</p>
+          </div>
+        </div>
+        <div class="border-t border-amber-700 mt-8 pt-8 text-center">
+          <p>&copy; 2023 Batik Nusantara. Seluruh hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Initialize Swiper
+      var swiper = new Swiper('.mySwiper', {
+        spaceBetween: 30,
+        effect: 'fade',
+        loop: true,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth',
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
